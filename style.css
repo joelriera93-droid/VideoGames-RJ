@@ -8,13 +8,18 @@ body {
     display: flex;
     flex-direction: column;
     font-family: system-ui, "Segoe UI", sans-serif;
-    background-color: #f5f8f8;
+    background-color: #5d7e7e;
     color: #1f2933;
+}
+H3{
+    color: rgb(6, 107, 107);
+    background-color: rgb(133, 236, 236);
 }
 
 header,footer {
-    background-color: #1b7256;
-    color: #ffffff;
+    
+    background-color: #c7ccca;
+    color: #d44242;
     padding: 20px;
     text-align: center;
 }
